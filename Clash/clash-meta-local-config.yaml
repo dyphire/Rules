@@ -463,7 +463,7 @@ proxy-groups:
 
   - name: 🎥 NETFLIX
     <<: *media-proxy
-  
+
   - name: 📽️ Emby
     <<: *SELECTL_PROXIES
 
@@ -509,7 +509,7 @@ proxy-groups:
     proxies:
       - REJECT
       - DIRECT
-  
+
   - name: 🎯 全球直连
     <<: *SELECTL_PROXIES
 
@@ -636,19 +636,19 @@ rule-providers:
   PT:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/Rules/Clash/Pt.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/Rules@master/Clash/Pt.yaml
     path: ./Providers/Ruleset/pt.yaml
     interval: 86400
   UnBan:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/UnBan.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/UnBan.yaml
     path: ./Providers/Ruleset/UnBan.yaml
     interval: 86400
   Download:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/Rules/Clash/Download.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/Rules@master/Clash/Download.yaml
     path: ./Providers/Ruleset/Download.yaml
     interval: 86400
   Applications:
@@ -660,7 +660,7 @@ rule-providers:
   LocalAreaNetwork:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/LocalAreaNetwork.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/LocalAreaNetwork.yaml
     path: ./Providers/Ruleset/LocalAreaNetwork.yaml
     interval: 86400
   Private:
@@ -678,25 +678,25 @@ rule-providers:
   BanAD:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/BanAD.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/BanAD.yaml
     path: ./Providers/Ruleset/BanAD.yaml
     interval: 86400
   BanProgramAD:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/BanProgramAD.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/BanProgramAD.yaml
     path: ./Providers/Ruleset/BanProgramAD.yaml
     interval: 86400
   BanEasyList:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/BanEasyList.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/BanEasyList.yaml
     path: ./Providers/Ruleset/BanEasyList.yaml
     interval: 86400
   BanEasyListChina:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/BanEasyListChina.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/BanEasyListChina.yaml
     path: ./Providers/Ruleset/BanEasyListChina.yaml
     interval: 86400
   Reject:
@@ -708,49 +708,49 @@ rule-providers:
   BanEasyPrivacy:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/BanEasyPrivacy.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/BanEasyPrivacy.yaml
     path: ./Providers/Ruleset/BanEasyPrivacy.yaml
     interval: 86400
   YouTube:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/YouTube/YouTube_No_Resolve.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube_No_Resolve.yaml
     path: ./Providers/Ruleset/YouTube.yaml
     interval: 86400
   Google:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Google/Google_No_Resolve.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google_No_Resolve.yaml
     path: ./Providers/Ruleset/Google.yaml
     interval: 86400
   GoogleCN:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/GoogleCN.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/GoogleCN.yaml
     path: ./Providers/Ruleset/GoogleCN.yaml
     interval: 86400
   GoogleFCM:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/GoogleFCM.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/GoogleFCM.yaml
     path: ./Providers/Ruleset/GoogleFCM.yaml
     interval: 86400
   GoogleCNProxyIP:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/GoogleCNProxyIP.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/GoogleCNProxyIP.yaml
     path: ./Providers/Ruleset/GoogleCNProxyIP.yaml
     interval: 86400
   OneDrive:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/OneDrive.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/OneDrive.yaml
     path: ./Providers/Ruleset/OneDrive.yaml
     interval: 86400
   Microsoft:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/Microsoft.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/Microsoft.yaml
     path: ./Providers/Ruleset/Microsoft.yaml
     interval: 86400
   ICloud:
@@ -762,151 +762,151 @@ rule-providers:
   Apple:
     type: http
     behavior: domain
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/Apple.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/Apple.yaml
     path: ./Providers/Ruleset/Apple.yaml
     interval: 86400
   Telegram:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Telegram/Telegram_No_Resolve.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram_No_Resolve.yaml
     path: ./Providers/Ruleset/Telegram.yaml
     interval: 86400
   Netflix:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Netflix/Netflix_Classical_No_Resolve.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Netflix/Netflix_Classical_No_Resolve.yaml
     path: ./Providers/Ruleset/Netflix.yaml
     interval: 86400
   Niconico:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/Niconico.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/Niconico.yaml
     path: ./Providers/Ruleset/Niconico.yaml
     interval: 86400
   Amazon:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/Amazon.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/Amazon.yaml
     path: ./Providers/Ruleset/Amazon.yaml
     interval: 86400
   BBC:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/BBCiPlayer.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/BBCiPlayer.yaml
     path: ./Providers/Ruleset/BBC.yaml
     interval: 86400
   ProxyMedia:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ProxyMedia.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ProxyMedia.yaml
     path: ./Providers/Ruleset/ProxyMedia.yaml
     interval: 86400
   Porn:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/Rules/Clash/Porn.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/Rules@master/Clash/Porn.yaml
     path: ./Providers/Ruleset/Porn.yaml
     interval: 86400
   Spotify:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Spotify/Spotify_No_Resolve.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Spotify/Spotify_No_Resolve.yaml
     path: ./Providers/Ruleset/Spotify.yaml
     interval: 86400
   OpenAI:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/OpenAI/OpenAI.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OpenAI/OpenAI.yaml
     path: ./Providers/Ruleset/OpenAI.yaml
     interval: 86400
   Steamcn:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/SteamCN/SteamCN.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/SteamCN/SteamCN.yaml
     path: ./Providers/Ruleset/steamcn.yaml
     interval: 86400
   Steam:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Steam/Steam.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml
     path: ./Providers/Ruleset/Steam.yaml
     interval: 86400
   Epic:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Epic/Epic.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Epic/Epic.yaml
     path: ./Providers/Ruleset/Epic.yaml
     interval: 86400
   Sony:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Sony/Sony.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Sony/Sony.yaml
     path: ./Providers/Ruleset/Sony.yaml
     interval: 86400
   Nintendo:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Nintendo/Nintendo.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Nintendo/Nintendo.yaml
     path: ./Providers/Ruleset/Nintendo.yaml
     interval: 86400
   Xbox:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Xbox/Xbox.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Xbox/Xbox.yaml
     path: ./Providers/Ruleset/xbox.yaml
     interval: 86400
   Game:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/Kazeta-chinu/ruleset/Game.yaml
+    url: https://fastly.jsdelivr.net/gh/Kazeta-chinu/ruleset@main/Game.yaml
     path: ./Providers/Ruleset/Game.yaml
     interval: 86400
   Bahamut:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/Bahamut.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/Bahamut.yaml
     path: ./Providers/Ruleset/Bahamut.yaml
     interval: 86400
   KKTV:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/KKTV/KKTV.yaml
+    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/KKTV/KKTV.yaml
     path: ./Providers/Ruleset/KKTV.yaml
     interval: 86400
   Manhua:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/Rules/Clash/manhua.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/Rules@master/Clash/manhua.yaml
     path: ./Providers/Ruleset/manhua.yaml
     interval: 86400
   BilibiliHMT:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/BilibiliHMT.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/BilibiliHMT.yaml
     path: ./Providers/Ruleset/BilibiliHMT.yaml
     interval: 86400
   IqiyiHMT:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/Ruleset/IqiyiHMT.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/Ruleset/IqiyiHMT.yaml
     path: ./Providers/Ruleset/IqiyiHMT.yaml
     interval: 86400
   ChinaMedia:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ChinaMedia.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ChinaMedia.yaml
     path: ./Providers/Ruleset/ChinaMedia.yaml
     interval: 86400
   ProxyLite:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ProxyLite.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ProxyLite.yaml
     path: ./Providers/Ruleset/ProxyLite.yaml
     interval: 86400
   ProxyGFWlist:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ProxyGFWlist.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ProxyGFWlist.yaml
     path: ./Providers/Ruleset/ProxyGFWlist.yaml
     interval: 86400
   GFW:
@@ -918,7 +918,7 @@ rule-providers:
   ExtraList:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/Rules/Clash/ExtraList.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/Rules@master/Clash/ExtraList.yaml
     path: ./Providers/Ruleset/ExtraList.yaml
     interval: 86400
   Proxy:
@@ -936,19 +936,19 @@ rule-providers:
   ChinaIp:
     type: http
     behavior: ipcidr
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ChinaIp.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ChinaIp.yaml
     path: ./Providers/Ruleset/ChinaIp.yaml
     interval: 86400
   ChinaDomain:
     type: http
     behavior: classical
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ChinaDomain.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ChinaDomain.yaml
     path: ./Providers/Ruleset/ChinaDomain.yaml
     interval: 86400
   ChinaCompanyIp:
     type: http
     behavior: ipcidr
-    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR/Clash/Providers/ChinaCompanyIp.yaml
+    url: https://fastly.jsdelivr.net/gh/dyphire/ACL4SSR@master/Clash/Providers/ChinaCompanyIp.yaml
     path: ./Providers/Ruleset/ChinaCompanyIp.yaml
     interval: 86400
   CNcidr:
